@@ -2,7 +2,9 @@
 
 int main(void)
 {
-	printf("Hello World!\n");
+	printf("HelloWorld!");
+	prinft("Тестим гит");
+	printf("Черри пикаем");
 
 	return 0;
 }
